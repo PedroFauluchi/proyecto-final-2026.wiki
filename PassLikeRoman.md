@@ -136,19 +136,7 @@ En esta etapa se realizará:
 
 ---
 
-## 2.2 Gráficos o bocetos ilustrativos
-
-Las imágenes utilizadas en la propuesta representan **bocetos conceptuales del aspecto visual del juego**.
-
-No constituyen el modelo final de las interfaces ni los gráficos definitivos, sino que representan una aproximación preliminar y orientativa de la distribución de los elementos en pantalla.
-
-Debido a ciertos problemas con la capacidad de la inteligencia artificial utilizada para generar las imágenes, existen algunos errores de coherencia entre ellas.
-
-Sin embargo, en cuanto a los botones y el aspecto general, representan lo que buscamos realizar.
-
----
-
-## 2.3 Otros aspectos a tener en cuenta
+## 2.2 Otros aspectos a tener en cuenta
 
 ### Balones históricos
 
